@@ -2,14 +2,6 @@
 /*
 !wp-content/
 
-# Ignore everything inside wp-includes
-wp-includes/*
-# But NOT the directory itself
-!wp-includes/
-# And NOT the specific file we want to track
-!wp-includes/meta.php
-
-
 # ignore all files starting with .
 .*
 php_errorlog
