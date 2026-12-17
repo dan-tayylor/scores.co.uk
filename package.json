@@ -1,11 +1,11 @@
 {
-  "name": "dantaylor-starter-theme",
+  "name": "scores",
   "version": "1.0.0",
   "description": "A starter theme for WordPress.",
   "main": "index.js",
   "scripts": {
-    "watch:style": "npx tailwindcss -i ./wp-content/themes/dantaylor-starter-theme/assets/css/style.css -o ./wp-content/themes/dantaylor-starter-theme/style.css --watch",
-    "build:style": "npx tailwindcss -i ./wp-content/themes/dantaylor-starter-theme/assets/css/style.css -o ./wp-content/themes/dantaylor-starter-theme/style.css --minify",
+    "watch:style": "npx tailwindcss -i ./wp-content/themes/scores/assets/css/style.css -o ./wp-content/themes/scores/style.css --watch",
+    "build:style": "npx tailwindcss -i ./wp-content/themes/scores/assets/css/style.css -o ./wp-content/themes/scores/style.css --minify",
     "wplint": "composer run format && composer run lint",
     "build": "run-s \"build:*\"",
     "prepare": "husky"

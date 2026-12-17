@@ -9,8 +9,8 @@
 		}
 	},
 	"scripts": {
-		"format": "@php ./vendor/squizlabs/php_codesniffer/bin/phpcbf --no-cache --standard=WordPress --report=full --ignore=wp-content/themes/dantaylor-starter-theme/node_modules,wp-content/themes/dantaylor-starter-theme/style.css,wp-content/themes/dantaylor-starter-theme/assets/js/vendor/splide.min.js,wp-content/themes/dantaylor-starter-theme/assets/css/vendor/splide.min.css ./wp-content/themes/dantaylor-starter-theme",
-		"lint": "@php ./vendor/squizlabs/php_codesniffer/bin/phpcs --no-cache --standard=WordPress --report=full --ignore=wp-content/themes/dantaylor-starter-theme/node_modules,wp-content/themes/dantaylor-starter-theme/style.css,wp-content/themes/dantaylor-starter-theme/assets/js/vendor/splide.min.js,wp-content/themes/dantaylor-starter-theme/assets/css/vendor/splide.min.css ./wp-content/themes/dantaylor-starter-theme",
+		"format": "@php ./vendor/squizlabs/php_codesniffer/bin/phpcbf --no-cache --standard=WordPress --report=full --ignore=wp-content/themes/scores/node_modules,wp-content/themes/scores/style.css,wp-content/themes/scores/assets/js/vendor/splide.min.js,wp-content/themes/scores/assets/css/vendor/splide.min.css ./wp-content/themes/scores",
+		"lint": "@php ./vendor/squizlabs/php_codesniffer/bin/phpcs --no-cache --standard=WordPress --report=full --ignore=wp-content/themes/scores/node_modules,wp-content/themes/scores/style.css,wp-content/themes/scores/assets/js/vendor/splide.min.js,wp-content/themes/scores/assets/css/vendor/splide.min.css ./wp-content/themes/scores",
 		"lint:errors": "@lint -n"
 	}
 }

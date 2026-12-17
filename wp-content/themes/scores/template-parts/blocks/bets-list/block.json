@@ -1,0 +1,16 @@
+{
+    "name": "bets-list",
+    "title": "Bets List",
+    "description": "List all published Bets posts in horizontal cards.",
+    "category": "content",
+    "icon": "tickets-alt",
+    "acf": {
+        "mode": "edit",
+        "renderTemplate": "bets-list.php"
+    },
+    "supports": {
+        "align": false,
+        "mode": false,
+        "anchor": true
+    }
+}

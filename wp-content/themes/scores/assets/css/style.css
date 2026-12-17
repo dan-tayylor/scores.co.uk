@@ -1,0 +1,48 @@
+/*!
+Theme Name: Scores
+Author: Scores
+Description: A starter theme for WordPress.
+Text Domain: scores
+Requires at least: 6.5
+Tested up to: 6.5.2
+Requires PHP: 7.4
+Version: 1.0.0
+License: GNU General Public License v2 or later
+License URI: http://www.gnu.org/licenses/gpl-2.0.html
+*/
+
+@import "tailwindcss" prefix(dt);
+
+@import "./tailwind/tailwind-theme.css";
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import "./tailwind/typography.css";
+@import "./tailwind/buttons-links.css";
+@import "./tailwind/nav.css";
+@import "./tailwind/news.css";
+
+@keyframes shortcode-fade-in {
+	from {
+		opacity: 0;
+	}
+	to {
+		opacity: 1;
+	}
+}
+
+.shortcode-block-content.is-loaded {
+	animation: shortcode-fade-in 700ms ease-out both;
+}
+
+@media (prefers-reduced-motion: reduce) {
+	.shortcode-block-content.is-loaded {
+		animation: none;
+	}
+}
+
+.footer-social-links .svg-icon {
+	fill: currentColor;
+}

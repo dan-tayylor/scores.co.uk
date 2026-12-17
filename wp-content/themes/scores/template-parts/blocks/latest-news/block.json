@@ -1,0 +1,16 @@
+{
+    "name": "latest-news",
+    "title": "Latest News",
+    "description": "Display the three most recently published news posts.",
+    "category": "content",
+    "icon": "admin-post",
+    "acf": {
+        "mode": "edit",
+        "renderTemplate": "latest-news.php"
+    },
+    "supports": {
+        "align": false,
+        "mode": false,
+        "anchor": true
+    }
+}

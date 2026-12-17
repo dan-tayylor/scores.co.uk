@@ -1,0 +1,39 @@
+.arrow-cta {
+    @apply dt:font-sora dt:font-medium dt:text-sm dt:text-green dt:tracking-wide dt:pr-8;
+	background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24' fill='none'%3E%3Cpath d='M5 12H19M13 6L19 12L13 18' stroke='%230B7A3E' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");
+	background-position: right center;
+	background-repeat: no-repeat;
+	background-size: 20px 20px;
+	transition: background-position 180ms ease-out;
+}
+
+.arrow-cta:hover {
+	background-position: calc(100% + 3px) center;
+}
+
+@media (prefers-reduced-motion: reduce) {
+	.arrow-cta {
+		transition: none;
+	}
+}
+
+.bet-claim-cta {
+	@apply dt:inline-block dt:px-3 dt:py-1 dt:rounded dt:font-sora dt:bg-green dt:text-white dt:text-xs dt:font-semibold dt:leading-5 dt:no-underline dt:border-2 dt:border-green dt:whitespace-nowrap;
+}
+
+.bet-claim-cta.bet-claim-cta-lg {
+	@apply dt:px-4 dt:py-2 dt:text-sm;
+}
+
+.bet-claim-cta.bet-claim-cta-outline{
+	@apply dt:bg-transparent dt:text-green;
+}
+
+.bet-claim-cta.bet-claim-cta-outline:hover{
+	@apply dt:text-white;
+}
+
+.bet-claim-cta:hover,
+.bet-claim-cta:focus-visible {
+	background: color-mix(in srgb, var(--dt-color-green) 85%, black);
+}

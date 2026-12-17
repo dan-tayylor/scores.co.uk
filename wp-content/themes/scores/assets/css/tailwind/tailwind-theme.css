@@ -1,0 +1,23 @@
+@theme {
+	/**
+	 * These theme variables use CSS variables set by WordPress using values
+	 * from your `theme.json` file.
+	 *
+	 * If you are using the classic editor, you may need to use hardcoded
+	 * color values instead of the `var()` functions below.
+	 */
+
+
+	--color-background: #F5F5F5;
+	--color-green: #0B7A3E;
+	--color-mist: #D4D4D4;
+	--color-misty: #F9F9F9;
+
+	/* Font Families */
+	--font-sora: "Sora", sans-serif;
+	--font-geist: "Geist", sans-serif;
+
+	/* Max width */
+	--max-width-site: 1232px;
+	--max-width-site-sm: 800px;
+}

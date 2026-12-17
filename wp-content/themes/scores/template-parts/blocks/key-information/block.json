@@ -1,0 +1,16 @@
+{
+    "name": "key-information",
+    "title": "Key Information",
+    "description": "Organize important information into titled sections with bulleted details.",
+    "category": "content",
+    "icon": "list-view",
+    "acf": {
+        "mode": "edit",
+        "renderTemplate": "key-information.php"
+    },
+    "supports": {
+        "align": false,
+        "mode": false,
+        "anchor": true
+    }
+}

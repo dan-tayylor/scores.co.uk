@@ -1,0 +1,16 @@
+{
+    "name": "key-information-cards",
+    "title": "Key Information Cards",
+    "description": "Display key information in a row of cards with titles and text.",
+    "category": "content",
+    "icon": "grid-view",
+    "acf": {
+        "mode": "edit",
+        "renderTemplate": "key-information-cards.php"
+    },
+    "supports": {
+        "align": false,
+        "mode": false,
+        "anchor": true
+    }
+}

@@ -1,0 +1,16 @@
+{
+    "name": "featured-bets",
+    "title": "Featured Bets",
+    "description": "Select up to four Bets posts to display in a row.",
+    "category": "content",
+    "icon": "tickets-alt",
+    "acf": {
+        "mode": "edit",
+        "renderTemplate": "featured-bets.php"
+    },
+    "supports": {
+        "align": false,
+        "mode": false,
+        "anchor": true
+    }
+}

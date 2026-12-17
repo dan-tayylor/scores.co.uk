@@ -1,0 +1,17 @@
+{
+	"name": "post-body",
+	"title": "Post Body",
+	"description": "WYSIWYG body content for posts.",
+	"category": "text",
+	"icon": "editor-paragraph",
+	"acf": {
+		"mode": "edit",
+		"renderTemplate": "post-body.php"
+	},
+	"supports": {
+		"align": false,
+		"mode": false,
+		"anchor": false,
+		"multiple": false
+	}
+}

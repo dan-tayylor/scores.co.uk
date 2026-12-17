@@ -1,0 +1,16 @@
+{
+    "name": "body-paragraph",
+    "title": "Body Paragraph",
+    "description": "A heading and WYSIWYG body content in a site-width section.",
+    "category": "content",
+    "icon": "editor-paragraph",
+    "acf": {
+        "mode": "edit",
+        "renderTemplate": "body-paragraph.php"
+    },
+    "supports": {
+        "align": false,
+        "mode": false,
+        "anchor": true
+    }
+}

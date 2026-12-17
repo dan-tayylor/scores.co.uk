@@ -1,0 +1,16 @@
+{
+    "name": "faqs",
+    "title": "FAQs",
+    "description": "Choose FAQ posts to display in an accordion.",
+    "category": "content",
+    "icon": "editor-help",
+    "acf": {
+        "mode": "edit",
+        "renderTemplate": "faqs.php"
+    },
+    "supports": {
+        "align": false,
+        "mode": false,
+        "anchor": true
+    }
+}

@@ -1,0 +1,44 @@
+h1, h2, h3, h4 {
+    @apply dt:font-sora dt:font-semibold dt:leading-tight;
+}
+
+.prose p{
+    @apply dt:mb-6 dt:leading-relaxed;
+}
+
+.prose p strong,
+.prose p b{
+    @apply dt:font-semibold;
+}
+
+.prose-sm p{
+    @apply dt:mb-4;
+}
+
+.prose p:last-child{
+    @apply dt:mb-0;
+}
+
+.prose p a{
+    @apply dt:underline;
+}
+
+.body-paragraph-block--green-links .prose a {
+    @apply dt:text-green;
+}
+
+.prose ul{
+    @apply dt:list-disc dt:mb-6 dt:pl-5;
+}
+
+.prose ol{
+    @apply dt:list-decimal dt:list-outside dt:mb-4 dt:pl-5;
+}
+
+.post-body-content h2, .post-body-content h3, .post-body-content h4 {
+    @apply dt:text-2xl dt:md:text-3xl dt:font-semibold dt:mb-4 dt:mt-6 dt:md:mt-8;
+}
+
+.post-body-content h2 b, .post-body-content h3 b, .post-body-content h4 b {
+    @apply dt:font-semibold;
+}

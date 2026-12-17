@@ -1,0 +1,16 @@
+{
+    "name": "shortcode",
+    "title": "Shortcode",
+    "description": "Add and render a WordPress shortcode.",
+    "category": "widgets",
+    "icon": "shortcode",
+    "acf": {
+        "mode": "edit",
+        "renderTemplate": "shortcode.php"
+    },
+    "supports": {
+        "align": false,
+        "mode": false,
+        "anchor": true
+    }
+}

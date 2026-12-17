@@ -1,0 +1,16 @@
+{
+    "name": "hero",
+    "title": "Hero",
+    "description": "A page title and WYSIWYG introduction in a side-by-side layout.",
+    "category": "hero",
+    "icon": "cover-image",
+    "acf": {
+        "mode": "edit",
+        "renderTemplate": "hero.php"
+    },
+    "supports": {
+        "align": false,
+        "mode": false,
+        "anchor": true
+    }
+}
